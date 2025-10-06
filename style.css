@@ -1,0 +1,103 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f4f0; /* soft cream */
+}
+
+/* Calculator box */
+.calculator {
+  background: #fff8f0;
+  border-radius: 15px;
+  padding: 20px;
+  width: 90%;
+  max-width: 340px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Display */
+#display {
+  width: 100%;
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  background: #fff4e6;
+  text-align: right;
+  padding: 10px;
+  font-size: 1.8rem;
+  color: #5b4636;
+  margin-bottom: 15px;
+  box-shadow: inset 0 0 3px rgba(0,0,0,0.05);
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Buttons */
+.btn {
+  width: 22%; 
+  height: 55px;
+  margin-bottom: 10px;
+  background: #ffe5d9;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #5b4636;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #ffd3b6;
+}
+
+/* Operators */
+.operator {
+  background: #ffd6a5;
+}
+
+.operator:hover {
+  background: #ffb085;
+}
+
+/* Equal button */
+.equal {
+  background: #a0c4ff;
+  color: #fff;
+  font-weight: bold;
+  width: 46%;
+}
+
+.equal:hover {
+  background: #779be0;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .btn {
+    width: 22%;
+    height: 50px;
+    font-size: 1rem;
+  }
+  .equal {
+    width: 46%;
+  }
+  #display {
+    font-size: 1.5rem;
+    height: 50px;
+  }
+}
